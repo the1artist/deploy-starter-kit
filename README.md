@@ -1,3 +1,5 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/0bff7e19-6991-4cdc-8af9-805a6c0360c5/deploy-status)](https://app.netlify.com/projects/newsocialmediaclone/deploys)
+
 # Dev-Starter-Kit
  *For My Students* 
 If you are doing any of my courses make sure you are using the right version this project is using gulp version 4.0.1 to view previous versions switch branches to older version
